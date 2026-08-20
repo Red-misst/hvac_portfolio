@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="en" id="html-root">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>TEXAS GRIT INDUSTRIAL HVAC</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Syne:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+    
+    <script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "error": "#ffb4ab",
+                      "inverse-on-surface": "#2d3133",
+                      "outline-variant": "#3e484c",
+                      "inverse-surface": "#e0e3e6",
+                      "on-background": "#e0e3e6",
+                      "surface-tint": "#6dd4f1",
+                      "on-secondary": "#2f3132",
+                      "secondary-container": "#454748",
+                      "primary-fixed-dim": "#6dd4f1",
+                      "surface-container-low": "#191c1e",
+                      "primary-fixed": "#afecff",
+                      "inverse-primary": "#00687b",
+                      "surface": "#101416",
+                      "tertiary-fixed": "#e1e2e6",
+                      "primary-container": "#5bc4e0",
+                      "on-secondary-fixed": "#1a1c1d",
+                      "tertiary-container": "#b5b7bb",
+                      "primary": "#7ae0fd",
+                      "on-surface-variant": "#bdc8cd",
+                      "background": "#101416",
+                      "on-primary-fixed-variant": "#004e5d",
+                      "surface-container-highest": "#323538",
+                      "surface-variant": "#323538",
+                      "on-tertiary-container": "#45484b",
+                      "secondary-fixed-dim": "#c6c6c7",
+                      "surface-bright": "#363a3c",
+                      "error-container": "#93000a",
+                      "on-primary-container": "#004f5f",
+                      "tertiary-fixed-dim": "#c5c6ca",
+                      "on-primary": "#003641",
+                      "surface-container": "#1d2022",
+                      "on-tertiary-fixed": "#191c1f",
+                      "on-primary-fixed": "#001f27",
+                      "surface-dim": "#101416",
+                      "on-secondary-fixed-variant": "#454748",
+                      "on-tertiary-fixed-variant": "#44474a",
+                      "secondary": "#c6c6c7",
+                      "on-error-container": "#ffdad6",
+                      "on-surface": "#e0e3e6",
+                      "on-tertiary": "#2e3134",
+                      "on-secondary-container": "#b4b5b6",
+                      "outline": "#879397",
+                      "surface-container-high": "#272a2d",
+                      "tertiary": "#d1d2d6",
+                      "surface-container-lowest": "#0b0f11",
+                      "on-error": "#690005",
+                      "secondary-fixed": "#e2e2e3",
+                      "structural-line": "#2A2D30",
+                      "accent": "#5BC4E0"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0px",
+                      "lg": "0px",
+                      "xl": "0px",
+                      "full": "0px"
+              },
+              "spacing": {
+                      "unit": "4px",
+                      "gutter": "24px",
+                      "margin-edge": "40px",
+                      "stack-lg": "32px",
+                      "container-max": "1440px",
+                      "stack-md": "16px",
+                      "stack-sm": "8px"
+              },
+              "fontFamily": {
+                      "body-md": ["Inter", "sans-serif"],
+                      "label-caps": ["JetBrains Mono", "monospace"],
+                      "body-lg": ["Inter", "sans-serif"],
+                      "data-mono": ["JetBrains Mono", "monospace"],
+                      "headline-md": ["Syne", "sans-serif"],
+                      "headline-lg-mobile": ["Syne", "sans-serif"],
+                      "headline-lg": ["Syne", "sans-serif"],
+                      "display-lg": ["Syne", "sans-serif"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "data-mono": ["14px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                      "headline-md": ["20px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "display-xl": ["80px", {"lineHeight": "1", "letterSpacing": "-0.03em", "fontWeight": "800"}],
+                      "display-xl-mobile": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}]
+              }
+            }
+          }
+        }
+    </script>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <style>
+        /* Smooth theme transition */
+        body, nav, header, section, footer {
+            transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+        }
+        /* Light mode overrides for HVAC (normally dark-first) */
+        html:not(.dark) body {
+            background-color: #f5f7f8;
+            color: #1c2426;
+        }
+        html:not(.dark) nav#navbar {
+            background-color: rgba(245, 247, 248, 0.9);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-accent selection:text-background min-h-screen flex flex-col">
+    <div id="section-nav"></div>
+    <div id="section-hero"></div>
+    <div id="section-services"></div>
+    <div id="section-projects"></div>
+    <div id="section-process"></div>
+    <div id="section-licensing"></div>
+    <div id="section-stats"></div>
+    <div id="section-footer"></div>
+
+    <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

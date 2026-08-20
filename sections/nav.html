@@ -1,0 +1,39 @@
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-md border-b border-outline-variant dark:border-outline-variant flex justify-between items-center px-margin-edge py-4 max-w-container-max mx-auto transition-all duration-300" id="navbar">
+<a class="text-headline-md font-headline-md font-bold text-on-surface dark:text-on-surface tracking-tighter hover:text-primary dark:hover:text-primary transition-colors duration-300" href="#">TEXAS GRIT HVAC</a>
+<div class="hidden md:flex items-center gap-gutter">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase" href="#services">SERVICES</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase" href="#projects">PROJECTS</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase" href="#process">PROCESS</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase" href="#licensing">LICENSING</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary dark:hover:text-primary transition-colors duration-300 font-label-caps text-label-caps uppercase" href="#contact">CONTACT</a>
+</div>
+<div class="hidden md:flex items-center gap-3">
+<a class="inline-flex items-center justify-center px-6 py-3 bg-primary-container text-on-primary-container font-label-caps text-label-caps uppercase tracking-widest border border-primary-container hover:bg-transparent hover:text-primary-container transition-all duration-300 btn-sweep z-10" href="#quote">GET QUOTE</a>
+<!-- Theme Toggle (Desktop) -->
+<button id="theme-toggle" aria-label="Toggle theme" class="flex items-center justify-center w-9 h-9 border border-outline-variant hover:border-accent rounded-none text-on-surface-variant hover:text-accent transition-colors">
+  <span id="theme-icon" class="material-symbols-outlined text-[20px]">light_mode</span>
+</button>
+</div>
+<div class="flex items-center gap-2 md:hidden">
+  <!-- Theme Toggle (Mobile) -->
+  <button id="theme-toggle-mobile" aria-label="Toggle theme" class="flex items-center justify-center w-9 h-9 border border-outline-variant hover:border-accent rounded-none text-on-surface-variant hover:text-accent transition-colors">
+    <span id="theme-icon-mobile" class="material-symbols-outlined text-[20px]">light_mode</span>
+  </button>
+  <button id="mobile-menu-open" aria-label="Menu" class="text-on-surface-variant hover:text-primary transition-colors">
+    <span class="material-symbols-outlined" style="font-size: 28px;">menu</span>
+  </button>
+</div>
+</nav>
+
+<!-- Mobile Menu Overlay -->
+<div id="mobile-menu" class="fixed inset-0 z-[60] bg-surface flex flex-col justify-center items-center gap-8 translate-x-full transition-transform duration-500 ease-in-out md:hidden">
+    <button id="mobile-menu-close" aria-label="Close Menu" class="absolute top-4 right-8 text-on-surface-variant hover:text-primary transition-colors">
+        <span class="material-symbols-outlined" style="font-size: 32px;">close</span>
+    </button>
+    <a class="mobile-nav-link text-headline-md text-on-surface hover:text-primary transition-colors uppercase tracking-widest" href="#services">SERVICES</a>
+    <a class="mobile-nav-link text-headline-md text-on-surface hover:text-primary transition-colors uppercase tracking-widest" href="#projects">PROJECTS</a>
+    <a class="mobile-nav-link text-headline-md text-on-surface hover:text-primary transition-colors uppercase tracking-widest" href="#process">PROCESS</a>
+    <a class="mobile-nav-link text-headline-md text-on-surface hover:text-primary transition-colors uppercase tracking-widest" href="#licensing">LICENSING</a>
+    <a class="mobile-nav-link text-headline-md text-on-surface hover:text-primary transition-colors uppercase tracking-widest" href="#contact">CONTACT</a>
+    <a class="mobile-nav-link mt-4 inline-flex items-center justify-center px-8 py-4 bg-primary-container text-on-primary-container font-label-caps text-label-caps uppercase tracking-widest border border-primary-container" href="#quote">GET QUOTE</a>
+</div>
