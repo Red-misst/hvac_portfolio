@@ -1,0 +1,179 @@
+<!-- Contact / Quote Request Section -->
+<section class="w-full py-16 bg-surface-container-low border-t border-structural-line reveal-up" id="contact">
+    <div class="max-w-container-max mx-auto px-margin-edge">
+
+        <!-- Section Header -->
+        <div class="mb-12 reveal-up">
+            <span class="font-label-caps text-label-caps text-accent uppercase tracking-widest block mb-3">// CONTACT</span>
+            <h2 class="font-display-lg text-[clamp(2rem,5vw,4rem)] text-on-surface leading-none uppercase">Request<br><span class="text-primary">A Quote.</span></h2>
+            <p class="font-body-md text-body-md text-on-surface-variant mt-4 max-w-lg border-l-2 border-structural-line pl-4">
+                Industrial & commercial HVAC engineering. Detailed quotes within 24 business hours. Licensed, bonded, insured across all of Texas.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+
+            <!-- Contact Form (8 cols) -->
+            <div class="lg:col-span-8 reveal-up" style="transition-delay: 0.1s;">
+                <div class="border border-structural-line bg-surface-container p-8">
+                    <div class="flex items-center gap-3 mb-8 pb-4 border-b border-structural-line">
+                        <div class="w-2 h-2 bg-accent"></div>
+                        <span class="font-label-caps text-label-caps text-accent uppercase tracking-widest">Quote Request Form</span>
+                    </div>
+
+                    <form class="space-y-5" id="hvac-contact-form">
+                        <!-- Row 1: Company + Contact Name -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2" for="hv-company">Company Name</label>
+                                <input
+                                    class="w-full bg-surface-container-high text-on-surface font-body-md text-body-md px-4 py-3 border border-structural-line focus:border-accent focus:outline-none placeholder:text-outline transition-colors"
+                                    id="hv-company" type="text" placeholder="Acme Industrial LLC" />
+                            </div>
+                            <div>
+                                <label class="block font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2" for="hv-name">Contact Name</label>
+                                <input
+                                    class="w-full bg-surface-container-high text-on-surface font-body-md text-body-md px-4 py-3 border border-structural-line focus:border-accent focus:outline-none placeholder:text-outline transition-colors"
+                                    id="hv-name" type="text" placeholder="John Smith" />
+                            </div>
+                        </div>
+
+                        <!-- Row 2: Phone + Email -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2" for="hv-phone">Phone</label>
+                                <input
+                                    class="w-full bg-surface-container-high text-on-surface font-body-md text-body-md px-4 py-3 border border-structural-line focus:border-accent focus:outline-none placeholder:text-outline transition-colors"
+                                    id="hv-phone" type="tel" placeholder="(512) 000-0000" />
+                            </div>
+                            <div>
+                                <label class="block font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2" for="hv-email">Email</label>
+                                <input
+                                    class="w-full bg-surface-container-high text-on-surface font-body-md text-body-md px-4 py-3 border border-structural-line focus:border-accent focus:outline-none placeholder:text-outline transition-colors"
+                                    id="hv-email" type="email" placeholder="contact@company.com" />
+                            </div>
+                        </div>
+
+                        <!-- Row 3: Project Type + Sq Footage -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2" for="hv-type">Project Type</label>
+                                <select
+                                    class="w-full bg-surface-container-high text-on-surface font-body-md text-body-md px-4 py-3 border border-structural-line focus:border-accent focus:outline-none transition-colors"
+                                    id="hv-type">
+                                    <option value="">Select type...</option>
+                                    <option>Industrial / Warehouse</option>
+                                    <option>Commercial Office</option>
+                                    <option>Data Center Cooling</option>
+                                    <option>Chiller Plant</option>
+                                    <option>Refrigeration System</option>
+                                    <option>Preventative Maintenance</option>
+                                    <option>Emergency Repair</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2" for="hv-sqft">Facility Size (sq ft)</label>
+                                <input
+                                    class="w-full bg-surface-container-high text-on-surface font-body-md text-body-md px-4 py-3 border border-structural-line focus:border-accent focus:outline-none placeholder:text-outline transition-colors"
+                                    id="hv-sqft" type="text" placeholder="e.g. 45,000" />
+                            </div>
+                        </div>
+
+                        <!-- Message -->
+                        <div>
+                            <label class="block font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-2" for="hv-message">Project Details</label>
+                            <textarea
+                                class="w-full bg-surface-container-high text-on-surface font-body-md text-body-md px-4 py-3 border border-structural-line focus:border-accent focus:outline-none placeholder:text-outline transition-colors resize-none"
+                                id="hv-message" rows="5" placeholder="Describe the scope, timeline, current system details, and any specific challenges..."></textarea>
+                        </div>
+
+                        <!-- Submit -->
+                        <button
+                            class="w-full inline-flex items-center justify-center gap-3 px-8 py-4 bg-primary-container text-on-primary-container font-label-caps text-label-caps uppercase tracking-widest border border-primary-container hover:bg-transparent hover:text-primary-container transition-all duration-300 btn-sweep z-10 mt-2"
+                            id="hvac-submit-btn"
+                            type="submit">
+                            <span class="material-symbols-outlined text-[18px]">send</span>
+                            Submit Quote Request
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Info Panel (4 cols) -->
+            <div class="lg:col-span-4 flex flex-col gap-5 reveal-up" style="transition-delay: 0.2s;">
+
+                <!-- Status Badge -->
+                <div class="border border-accent bg-surface-container p-6 flex flex-col gap-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-2 h-2 rounded-full bg-accent" style="animation: pulse-glow 2s infinite;"></div>
+                        <span class="font-label-caps text-label-caps text-accent uppercase tracking-widest">Response Within 24hrs</span>
+                    </div>
+                    <p class="font-body-md text-body-md text-on-surface-variant">
+                        Detailed technical proposals with equipment specs and labor breakdowns provided on every quote.
+                    </p>
+                </div>
+
+                <!-- Contact Details -->
+                <div class="border border-structural-line bg-surface-container p-6 space-y-5">
+                    <div class="flex items-center gap-3 pb-4 border-b border-structural-line">
+                        <div class="w-2 h-2 bg-outline-variant"></div>
+                        <span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Direct Contact</span>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-accent text-[20px] mt-0.5">call</span>
+                        <div>
+                            <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-1">Phone</p>
+                            <p class="font-headline-md text-headline-md text-on-surface">(512) 000-0000</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-accent text-[20px] mt-0.5">mail</span>
+                        <div>
+                            <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-1">Email</p>
+                            <p class="font-body-md text-body-md text-on-surface">quotes@texasgrit.com</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <span class="material-symbols-outlined text-accent text-[20px] mt-0.5">location_on</span>
+                        <div>
+                            <p class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest mb-1">Service Area</p>
+                            <p class="font-body-md text-body-md text-on-surface">Austin Metro & All of Texas</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Credentials -->
+                <div class="border border-structural-line bg-surface-container p-6">
+                    <div class="flex items-center gap-3 pb-4 border-b border-structural-line mb-4">
+                        <div class="w-2 h-2 bg-outline-variant"></div>
+                        <span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Credentials</span>
+                    </div>
+                    <div class="space-y-2 font-data-mono text-data-mono text-on-surface-variant">
+                        <div class="flex justify-between">
+                            <span>TACLA LICENSE</span><span class="text-accent">#00000C</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>EPA 608</span><span class="text-accent">CERTIFIED</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>BONDED & INSURED</span><span class="text-accent">TX</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<style>
+    @keyframes pulse-glow {
+        0%   { box-shadow: 0 0 0 0 rgba(91, 196, 224, 0.7); }
+        70%  { box-shadow: 0 0 0 6px rgba(91, 196, 224, 0); }
+        100% { box-shadow: 0 0 0 0 rgba(91, 196, 224, 0); }
+    }
+</style>

@@ -6,6 +6,7 @@ const SECTIONS = [
   { id: 'section-process',   file: 'sections/process.html'   },
   { id: 'section-licensing', file: 'sections/licensing.html' },
   { id: 'section-stats',     file: 'sections/stats.html'     },
+  { id: 'section-contact',   file: 'sections/contact.html'   },
   { id: 'section-footer',    file: 'sections/footer.html'    },
 ];
 
