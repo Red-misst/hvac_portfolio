@@ -29,8 +29,10 @@
                     href="#">SITEMAP</a>
             </div>
             <div class="text-left md:text-right">
-                <p class="font-data-mono text-data-mono text-outline-variant uppercase">© 2026 TEXAS GRIT INDUSTRIAL
-                    HVAC.</p>
+                <p class="font-data-mono text-data-mono text-outline-variant uppercase">© <span id="current-year"></span> TEXAS GRIT INDUSTRIAL
+                    HVAC.
+                    <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
+                </p>
                 <p class="font-data-mono text-data-mono text-accent mt-1">TACLA LIC #00000C. AUSTIN, TX.</p>
             </div>
         </div>
